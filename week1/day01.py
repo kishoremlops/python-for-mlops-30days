@@ -13,9 +13,9 @@ cpu_usage = psutil.cpu_percent(interval=1)
 
 
 if cpu_usage > 80.0 : 
-    print(f"[CRITICAL] : {hostname} CPU is at {cpu_usage}%!")
+    print(f"[CRITICAL] : {hostname} CPU is at {cpu_usage:.5f}%!")
 else :
-    print(f"[NORMAL] : {hostname} CPU is normal at {cpu_usage}%")
+    print(f"[NORMAL] : {hostname} CPU is normal at {cpu_usage:20.5f}%")
     
 
 
